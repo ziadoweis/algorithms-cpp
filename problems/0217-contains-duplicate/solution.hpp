@@ -10,18 +10,10 @@ using namespace std;
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        vector<int> checkedNums;
-        int dupCounter = 0;
-        for (int i = 0; i < nums.size(); i++) {
-            checkedNums.push_back(nums[i]);
-            for (int j = 0; j < checkedNums.size(); j++) {
-                if (nums[i] == checkedNums [j]) {
-                    dupCounter++;
-                }
-            }
-        }
-        if (dupCounter != 0) {
-            return true;
+        unordered_set<int> checked;
+        checked.reserve(nums.size());
+        for (const int& item : nums) {
+            if (!checked.insert(item).second) { return true; }
         }
         return false;
     }

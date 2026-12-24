@@ -8,10 +8,9 @@ Help: none / hint / watched solution (only "Accepted + none" counts as won witho
 | # | Date | Min | Result | Help | What happened |
 |---|------|-----|--------|------|---------------|
 | 1 | 2026-12-24 | 25 min | Time limit and Wrong Answer | No | Didnt finish in time |
+| 2 | 2026-12-24 | 25 min | Accepted | none | Passed all tests |
 
 ## Final approach (my words)
-Pattern: I tried a nested for loop
-How it works: I tried to go through a duplicated vector to check each vector against each other, but it didn't pass the tests.
-Time: O(?)  Space: O(?)
+Pattern: I looked more into c++ documentation and found unordered sets, which was the key to my solution.
+How it works: An unordered set only adds an item if it doesn't already exist, and it has a few methods that allow you to check if a method was added to it or not.
 
-## What I'd tell myself next time
